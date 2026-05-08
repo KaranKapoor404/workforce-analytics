@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+output/logs/*.log
+data/raw/*.xlsx
+!data/raw/.gitkeep
